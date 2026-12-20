@@ -5,7 +5,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import androidx.navigation.NavController
+import androidx.navigation.NavHostController
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -49,7 +49,7 @@ private val nextArg = navArgument("next") {
  * follow-up only starts after the verification reports success.
  */
 @Composable
-fun AppNavHost(navController: NavController = rememberNavController()) {
+fun AppNavHost(navController: NavHostController = rememberNavController()) {
     val container = appContainer()
     val settings by container.settings.settings.collectAsStateWithLifecycle(initialValue = AppSettings())
 
@@ -166,7 +166,7 @@ fun AppNavHost(navController: NavController = rememberNavController()) {
 }
 
 /** Pops the current verification screen, then opens [next] if one was requested. */
-private fun NavController.finishThen(next: String?) {
+private fun NavHostController.finishThen(next: String?) {
     popBackStack()
     if (!next.isNullOrEmpty()) navigate(next)
 }

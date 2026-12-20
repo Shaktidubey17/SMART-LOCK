@@ -59,7 +59,7 @@ class LockGateActivity : FragmentActivity() {
         }
     }
 
-    override fun onNewIntent(intent: Intent?) {
+    override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         applyIntent(intent)
     }

@@ -50,7 +50,7 @@ abstract class AppLockDatabase : RoomDatabase() {
             Room.databaseBuilder(context, AppLockDatabase::class.java, "smartlock_applock.db")
                 // Only app-selection rows live here. If the file is ever unreadable, the list is
                 // rebuilt empty and the user re-selects apps; no secrets are stored in this database.
-                .fallbackToDestructiveMigration(dropAllTables = true)
+                .fallbackToDestructiveMigration()
                 .build()
     }
 }
