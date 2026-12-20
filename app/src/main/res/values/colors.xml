@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sl_background">#080B14</color>
+    <color name="sl_surface">#111827</color>
+    <color name="sl_neon_blue">#00B8FF</color>
+    <color name="sl_blue">#247BFF</color>
+    <color name="sl_text">#FFFFFF</color>
+    <color name="sl_text_secondary">#9CA3AF</color>
+    <color name="sl_success">#22C55E</color>
+    <color name="sl_error">#EF4444</color>
+    <color name="ic_launcher_background">#080B14</color>
+</resources>

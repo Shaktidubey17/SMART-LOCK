@@ -1,0 +1,26 @@
+# Gradle / Android build output
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+.idea/
+*.iml
+local.properties
+.cxx/
+captures/
+.externalNativeBuild/
+
+# Secrets: never commit keystores or signing credentials
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+google-services.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp

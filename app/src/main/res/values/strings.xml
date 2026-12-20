@@ -1,0 +1,176 @@
+<resources>
+    <string name="app_name">SMART LOCK</string>
+
+    <string name="dashboard_title">SMART LOCK</string>
+    <string name="status_protected">Protected</string>
+    <string name="status_partial">Partially protected</string>
+    <string name="status_unprotected">Not set up</string>
+
+    <string name="card_screen_lock">Screen Lock</string>
+    <string name="card_screen_lock_desc">Choose how SMART LOCK unlocks inside the app.</string>
+    <string name="card_app_lock">App Lock</string>
+    <string name="card_app_lock_desc">Protect selected apps with an authentication gate.</string>
+    <string name="card_dynamic_pin">Dynamic PIN</string>
+    <string name="card_dynamic_pin_desc">Shuffling keypad that changes after every tap.</string>
+    <string name="card_pattern">Pattern Lock</string>
+    <string name="card_pattern_desc">3×3 drawn pattern with attempt throttling.</string>
+    <string name="card_voice">Voice Lock</string>
+    <string name="card_voice_desc">Spoken passphrase, always backed by PIN.</string>
+    <string name="card_signature">Signature Lock</string>
+    <string name="card_signature_desc">Touch-drawn signature with adjustable tolerance.</string>
+    <string name="card_fingerprint">Fingerprint</string>
+    <string name="card_fingerprint_desc">Device biometrics via BiometricPrompt.</string>
+    <string name="card_security">Security Center</string>
+    <string name="card_security_desc">Change secrets, recovery, failed-attempt status.</string>
+    <string name="card_recovery">Recovery Settings</string>
+    <string name="card_recovery_desc">Recovery PIN and authenticated reset.</string>
+    <string name="card_permissions">Permission Status</string>
+    <string name="card_permissions_desc">See and grant what SMART LOCK needs.</string>
+    <string name="card_settings">Settings</string>
+    <string name="card_settings_desc">Theme, feedback, cooldown and about.</string>
+
+    <string name="common_back">Back</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_save">Save</string>
+    <string name="common_delete">Delete</string>
+    <string name="common_clear">Clear</string>
+    <string name="common_continue">Continue</string>
+    <string name="common_open_settings">Open settings</string>
+    <string name="common_granted">Granted</string>
+    <string name="common_not_granted">Not granted</string>
+    <string name="common_not_set">Not set up</string>
+    <string name="common_set">Set up</string>
+
+    <string name="pin_title">Dynamic PIN</string>
+    <string name="pin_setup_enter">Create a 4-digit PIN</string>
+    <string name="pin_setup_confirm">Confirm your PIN</string>
+    <string name="pin_setup_mismatch">PINs did not match. Start again.</string>
+    <string name="pin_setup_done">PIN saved securely.</string>
+    <string name="pin_verify_prompt">Tap the digits of your PIN. The keypad moves after every tap.</string>
+    <string name="pin_wrong">Incorrect PIN</string>
+    <string name="pin_cooldown">Too many attempts. Wait %1$s</string>
+    <string name="pin_not_set">No PIN is set yet.</string>
+    <string name="pin_unlocked">Unlocked</string>
+    <string name="pin_change_title">Change PIN</string>
+    <string name="pin_current_prompt">Enter your current PIN first</string>
+
+    <string name="pattern_title">Pattern Lock</string>
+    <string name="pattern_draw_new">Draw a new pattern (at least 4 dots)</string>
+    <string name="pattern_draw_confirm">Draw it again to confirm</string>
+    <string name="pattern_mismatch">Patterns did not match</string>
+    <string name="pattern_too_short">Connect at least 4 dots</string>
+    <string name="pattern_saved">Pattern saved</string>
+    <string name="pattern_verify">Draw your pattern</string>
+    <string name="pattern_wrong">Wrong pattern</string>
+    <string name="pattern_correct">Pattern accepted</string>
+    <string name="pattern_not_set">No pattern set yet</string>
+
+    <string name="voice_title">Voice Lock</string>
+    <string name="voice_intro">Your passphrase is matched on recognised words. It is not proof of identity, so it is always combined with your PIN or fingerprint.</string>
+    <string name="voice_permission_needed">Microphone permission is needed to record your passphrase.</string>
+    <string name="voice_permission_denied">Microphone permission was denied. You can still use PIN or fingerprint.</string>
+    <string name="voice_listening">Listening… speak your passphrase</string>
+    <string name="voice_processing">Processing…</string>
+    <string name="voice_success">Passphrase accepted</string>
+    <string name="voice_failure">Passphrase did not match</string>
+    <string name="voice_enrolled_count">Recordings saved: %1$d of 3</string>
+    <string name="voice_record_again">Record another sample</string>
+    <string name="voice_replace">Replace passphrase</string>
+    <string name="voice_no_recognizer">Speech recognition is not available on this device.</string>
+    <string name="voice_network_note">Some devices need an internet connection for speech recognition. SMART LOCK never uploads your audio itself.</string>
+
+    <string name="signature_title">Signature Lock</string>
+    <string name="signature_draw_prompt">Sign in the area below</string>
+    <string name="signature_too_short">Signature is too short. Draw a little more.</string>
+    <string name="signature_saved">Signature saved</string>
+    <string name="signature_match">Signature accepted</string>
+    <string name="signature_mismatch">Signature does not match</string>
+    <string name="signature_tolerance">Matching tolerance</string>
+    <string name="signature_clear">Clear</string>
+    <string name="signature_note">Signature is a convenience check, not high-assurance identity verification.</string>
+
+    <string name="fingerprint_title">Fingerprint</string>
+    <string name="fingerprint_unavailable_hw">This device has no supported biometric hardware.</string>
+    <string name="fingerprint_none_enrolled">No fingerprint is enrolled. Add one in system settings.</string>
+    <string name="fingerprint_unsupported">Biometric authentication is not available right now.</string>
+    <string name="fingerprint_ready">Biometric unlock is ready</string>
+    <string name="fingerprint_prompt_title">SMART LOCK</string>
+    <string name="fingerprint_prompt_subtitle">Confirm it is you</string>
+    <string name="fingerprint_lockout">Too many attempts. Use your PIN.</string>
+    <string name="fingerprint_success">Verified</string>
+    <string name="fingerprint_failed">Not recognised</string>
+    <string name="fingerprint_enable">Use fingerprint for unlock</string>
+
+    <string name="applock_title">App Lock</string>
+    <string name="applock_search">Search apps</string>
+    <string name="applock_protected_header">Protected apps</string>
+    <string name="applock_none_protected">No apps are protected yet.</string>
+    <string name="applock_usage_needed">Usage Access is required so SMART LOCK can see which app is open.</string>
+    <string name="applock_usage_explain">SMART LOCK reads only the name of the app in the foreground. It does not read app content, notifications or keystrokes.</string>
+    <string name="applock_service_running">Protection is running</string>
+    <string name="applock_service_stopped">Protection is stopped</string>
+    <string name="applock_start">Start protection</string>
+    <string name="applock_stop">Stop protection</string>
+    <string name="applock_auth_pref">Unlock method for apps</string>
+    <string name="applock_limit_note">App Lock is best effort. Android may delay detection by about a second, and some manufacturers restrict background services. Protection can stop if SMART LOCK is force-stopped or loses permission, and the status above shows this.</string>
+    <string name="applock_gate_title">Unlock %1$s</string>
+
+    <string name="security_title">Security Center</string>
+    <string name="security_health">Security health</string>
+    <string name="security_failed_count">Failed attempts: %1$d</string>
+    <string name="security_cooldown_active">Cooldown active: %1$s</string>
+    <string name="security_cooldown_none">No cooldown</string>
+    <string name="security_reset_title">Authenticated reset</string>
+    <string name="security_reset_explain">Reset removes every stored secret and protected app. You must confirm with your recovery PIN first.</string>
+    <string name="security_reset_done">All secrets were removed.</string>
+    <string name="security_bio_toggle">Allow fingerprint unlock</string>
+
+    <string name="recovery_title">Recovery Settings</string>
+    <string name="recovery_pin_label">Recovery PIN (4 digits)</string>
+    <string name="recovery_pin_set">Recovery PIN is set</string>
+    <string name="recovery_pin_not_set">No recovery PIN yet</string>
+    <string name="recovery_explain">Recovery is possible only with your recovery PIN. There is no hidden bypass.</string>
+
+    <string name="permissions_title">Permission Status</string>
+    <string name="permissions_mic">Microphone (Voice Lock)</string>
+    <string name="permissions_notifications">Notifications (App Lock status)</string>
+    <string name="permissions_usage">Usage Access (App Lock)</string>
+    <string name="permissions_biometric">Biometric hardware</string>
+    <string name="permissions_mic_explain">Needed only while you record a voice passphrase. Nothing is recorded in the background.</string>
+    <string name="permissions_usage_explain">Lets App Lock see which app is in the foreground.</string>
+    <string name="permissions_notif_explain">Shows the App Lock protection status.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_dark">Premium black (default)</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_vibration">Vibration feedback</string>
+    <string name="settings_sound">Sound feedback</string>
+    <string name="settings_cooldown">Failed-attempt limit before cooldown</string>
+    <string name="settings_default_auth">Default authentication</string>
+    <string name="settings_enabled_methods">Enabled lock methods</string>
+    <string name="settings_privacy">Privacy policy</string>
+    <string name="settings_about">About SMART LOCK</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_body">SMART LOCK keeps every secret on this device. Biometric, voice and signature data never leave the phone.</string>
+    <string name="privacy_body">SMART LOCK works offline. It stores PINs, patterns and signature templates only as encrypted, hashed values protected by a key in the Android Keystore. It does not collect analytics, use cloud accounts or send biometric, voice or signature data anywhere. Voice recognition uses your device\'s speech service, which may use the internet depending on the device.</string>
+
+    <string name="method_pin">Dynamic PIN</string>
+    <string name="method_pattern">Pattern</string>
+    <string name="method_signature">Signature</string>
+    <string name="method_fingerprint">Fingerprint</string>
+    <string name="method_voice">Voice (with PIN)</string>
+
+    <string name="unlock_title">Unlock SMART LOCK</string>
+    <string name="unlock_choose">Choose an unlock method</string>
+    <string name="unlock_use_pin">Use PIN</string>
+    <string name="unlock_use_pattern">Use pattern</string>
+    <string name="unlock_use_signature">Use signature</string>
+    <string name="unlock_use_fingerprint">Use fingerprint</string>
+    <string name="unlock_use_voice">Use voice</string>
+    <string name="unlock_success">Unlocked</string>
+    <string name="unlock_failed">Verification failed</string>
+
+    <string name="content_shield">Security shield</string>
+    <string name="content_back">Go back</string>
+</resources>
